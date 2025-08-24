@@ -1,33 +1,44 @@
 ---
-title: 'Introduction'
-description: 'Example section for showcasing API endpoints'
+title: 'API Overview'
+description: 'Learn about our API and how to use it'
 ---
 
-<Note>
-  If you're not looking to build API reference documentation, you can delete
-  this section by removing the api-reference folder.
-</Note>
+# API Documentation
 
-## Welcome
+Welcome to our API documentation! This documentation is automatically generated from our OpenAPI specification, ensuring it's always up-to-date with the latest API changes.
 
-There are two ways to build API documentation: [OpenAPI](https://mintlify.com/docs/api-playground/openapi/setup) and [MDX components](https://mintlify.com/docs/api-playground/mdx/configuration). For the starter kit, we are using the following OpenAPI specification.
+## 🚀 Quick Start
 
-<Card
-  title="Plant Store Endpoints"
-  icon="leaf"
-  href="https://github.com/mintlify/starter/blob/main/api-reference/openapi.json"
->
-  View the OpenAPI specification file
-</Card>
+Our API is available at `http://localhost:3000/api` and provides a comprehensive set of endpoints for your applications.
 
-## Authentication
+## 📖 Interactive Documentation
 
-All API endpoints are authenticated using Bearer tokens and picked up from the specification file.
+- **OpenAPI Specification**: View the complete interactive API specification
+- **Endpoint Examples**: See detailed examples for each endpoint
+- **Try It Out**: Test API calls directly from the documentation
 
-```json
-"security": [
-  {
-    "bearerAuth": []
-  }
-]
+## 🔗 API Base URL
+
 ```
+http://localhost:3000/api
+```
+
+## 📋 Available Endpoints
+
+Explore our endpoints in the navigation to see:
+- **GET** - Retrieve data
+- **POST** - Create new resources
+- **PUT/PATCH** - Update existing resources
+- **DELETE** - Remove resources
+
+## 🔐 Authentication
+
+Details about authentication methods will be displayed in the OpenAPI specification.
+
+## 📊 Response Formats
+
+All API responses are returned in JSON format with consistent error handling.
+
+## 🆕 Auto-Updates
+
+This documentation automatically updates whenever we modify our OpenAPI specification, so you'll always have the latest information!
